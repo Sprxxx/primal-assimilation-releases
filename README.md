@@ -13,8 +13,10 @@ Verified builds will be attached to
 Each release will identify the supported Minecraft, NeoForge, and dependency
 versions and provide a SHA-256 checksum.
 
-There is no public release attached yet. A build will be published only after
-its release gates and owner-run live checks are complete.
+The current public test build is
+[1.0.0 Beta 1](https://github.com/Sprxxx/primal-assimilation-releases/releases/tag/v1.0.0-beta.1).
+This beta begins the live testing phase; unperformed in-game checks remain
+clearly marked as unverified until tester reports are available.
 
 ## Report a problem
 
@@ -33,6 +35,10 @@ private data before sharing logs or configuration files.
 - NeoForge 26.2.0.32-beta
 - YetAnotherConfigLib 3.9.6+26.2-neoforge
 - Optional: Jade and Player Animation Library compatible with Minecraft 26.2
+
+The initial beta testing target is singleplayer and small servers with roughly
+10 simultaneous players. This is not yet a certified performance claim. Larger
+servers are experimental until testing provides enough evidence.
 
 ## Source and license
 
