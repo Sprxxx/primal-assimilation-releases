@@ -1,0 +1,83 @@
+name: Bug report
+description: Report a reproducible Primal Assimilation problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove personal information from logs, config exports, and world files before attaching them.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Primal Assimilation version
+      placeholder: 1.0.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: game-loader-version
+    attributes:
+      label: Minecraft and NeoForge versions
+      placeholder: Minecraft 26.2, NeoForge 26.2.0.32-beta
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Required and optional dependency versions
+      description: Include YACL and any optional integrations such as Jade or Player Animation Library, or state that each is absent.
+      placeholder: |
+        YACL: ...
+        Jade: absent / ...
+        Player Animation Library: absent / ...
+    validations:
+      required: true
+  - type: textarea
+    id: mod-list
+    attributes:
+      label: Mod list
+      description: Attach your exported mod list or paste every installed mod and version.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant client and server logs
+      description: Attach or link `latest.log`, crash reports, and dedicated-server logs relevant to the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: world-upgrade-history
+    attributes:
+      label: World-upgrade and migration history
+      description: State whether the world predates this mod version or has been opened with earlier Primal Assimilation versions.
+    validations:
+      required: true
+  - type: textarea
+    id: config-export
+    attributes:
+      label: Relevant configuration or export snapshot
+      description: Attach the relevant config file or sanitized `/essence config export` snapshot. State if defaults are in use.
+    validations:
+      required: true

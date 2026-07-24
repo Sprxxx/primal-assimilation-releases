@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Release and installation information
+    url: https://github.com/Sprxxx/primal-assimilation-releases#readme
+    about: Check supported versions and release status before filing a bug.
